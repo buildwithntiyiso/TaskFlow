@@ -22,16 +22,16 @@ TaskFlow is a desktop-based task management application developed using C# and W
 ## Screenshots
 
 ### Main Dashboard
-![TaskFlow Dashboard](Screenshots/taskflow-dashboard.png)
+![TaskFlow Dashboard](TaskFlow/Screenshots/taskflow-dashboard.png)
 
 ### Task Management
-![Task Management](Screenshots/taskflow-task-management.png)
+![Task Management](TaskFlow/Screenshots/taskflow-task-management.png)
 
 ### Editing Tasks
-![Edit Task](Screenshots/taskflow-edit-task.png)
+![Edit Task](TaskFlow/Screenshots/taskflow-edit-task.png)
 
 ### Dashboard Statistics
-![Task Statistics](Screenshots/taskflow-statistics.png)
+![Task Statistics](TaskFlow/Screenshots/taskflow-statistics.png)
 
 ## Getting Started
 
